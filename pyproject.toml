@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bxtauth"
+version = "1.2.0"
+description = "BXTAuth Python SDK with built-in Cloudflare DNS (1.1.1.1 / 1.0.0.1)"
+requires-python = ">=3.8"
+dependencies = ["requests"]
